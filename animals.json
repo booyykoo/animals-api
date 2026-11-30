@@ -1,0 +1,38 @@
+
+[
+  {
+    "Id": 1,
+    "Name": "Bear",
+    "Subtitle": "Strong forest animal",
+    "Description": "Bears are large mammals that live in forests and mountains.",
+    "ImageSource": "bear.jpg"
+  },
+  {
+    "Id": 2,
+    "Name": "Cat",
+    "Subtitle": "Cute domestic animal",
+    "Description": "Cats are playful and independent domestic animals.",
+    "ImageSource": "cat.jpg"
+  },
+  {
+    "Id": 3,
+    "Name": "Dog",
+    "Subtitle": "Loyal human friend",
+    "Description": "Dogs are friendly and loyal animals that enjoy spending time with people.",
+    "ImageSource": "dog.jpg"
+  },
+  {
+    "Id": 4,
+    "Name": "Elephant",
+    "Subtitle": "Largest land animal",
+    "Description": "Elephants are intelligent animals with long trunks and large ears.",
+    "ImageSource": "elephant.jpg"
+  },
+  {
+    "Id": 5,
+    "Name": "Monkey",
+    "Subtitle": "Active and intelligent animal",
+    "Description": "Monkeys are social animals that often live in tropical forests.",
+    "ImageSource": "monkey.jpg"
+  }
+]
